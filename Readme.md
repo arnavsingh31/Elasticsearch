@@ -1,0 +1,1 @@
+This Repository is used to setup a single node elasticsearch inside a docker.
